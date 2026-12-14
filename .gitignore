@@ -6,3 +6,11 @@ data/
 results/
 assets/overleaf
 jac-norms/
+# Local secrets and transient AI/test files
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
